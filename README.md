@@ -8,10 +8,21 @@ A hard samurai action game drawn in ink. Learn the blade, then climb something f
 
 **[Get the latest version](https://github.com/leoscarnes/kurozumi-playtest/releases/latest)**
 
-- **Mac** (528 MB): `Kurozumi-0.2.0-mac.zip`. Best on Apple silicon (M1 or newer).
-- **Windows** (504 MB): `Kurozumi-0.2.0-windows.zip`. 64-bit, with a graphics card that supports Vulkan. This one has not been tried on a real Windows PC yet, so please say whether it starts.
+- **Mac** (567 MB): `Kurozumi-0.3.0-mac.zip`. Best on Apple silicon (M1 or newer).
+- **Windows** (543 MB): `Kurozumi-0.3.0-windows.zip`. 64-bit, with a graphics card that supports Vulkan. This one has not been tried on a real Windows PC yet, so please say whether it starts.
 
-You don't need a GitHub account or anything else installed. If you have 0.1.0, replace it with this one.
+You don't need a GitHub account or anything else installed. If you have an older version, replace it with this one. It fixes the camera spinning around when a giant slams the ground.
+
+## Everything breaks
+
+![A samurai lands in front of an eight-story tower while its upper floors come down](pictures/tower.jpg)
+
+- **Houses come down.** Cut the posts and the floors, roofs and rooms fall in, piece by piece. Giants go straight through them.
+- **An eight-story tower** on the temple map. Beat someone in a duel on the third floor or higher and finish them: you go down through the floors together, and only you walk out.
+- **The temple bell.** Cut its rope while somebody stands under it. Then split the bell.
+- **Trees and boulders too.** Almost every tree can be felled, and boulders can be climbed and broken.
+
+![A samurai about to cut the rope of the temple bell with another samurai standing under it](pictures/bell.jpg)
 
 ## The giants
 
@@ -45,16 +56,15 @@ Every match runs on your own computer. The other fighters are played by the game
 
 ![Capture the flag in split screen](pictures/split-screen.jpg)
 
-## New in 0.2.0
+## New in 0.3.0
 
-- Giants of forty and ninety meters, and Gaki packs
-- Blood Moon, and Survival for two
-- Much larger maps for Survival and Capture the flag, and furnished houses to fight through
-- Three new weapons: kanabo, naginata and nodachi
-- Smoother attacks that flow into each other
-- A new body, with proper shoulders and neck
-- A bigger Armory, and music
-- A Test Arena where you can call up any enemy or any wave
+- The camera no longer spins after a giant's slam
+- Houses that can be brought down, and an eight-story tower with its own finisher
+- The falling temple bell
+- Almost every tree can be felled, and boulders are solid and break
+- Small things on the ground everywhere, cut and thrown by your blows
+- Giants move with their whole weight and tear up the ground
+- Capes and shoulder armor sit properly, and fights start without the shaking
 
 ## Opening it the first time
 
@@ -89,9 +99,8 @@ Controllers work too, and everything can be changed in Settings. Split screen ne
 
 ## Known problems
 
-- You can walk through some rocks.
-- Not every wall or building breaks yet.
-- The biggest giant's movements are being reworked.
+- The biggest halls and shrines do not come down yet.
+- Duels start far from the tower, so you have to lure your opponent up there.
 - The biggest fights are heavy. If it runs slowly, go down one step on the quality preset in Settings first.
 
 ## Feedback
