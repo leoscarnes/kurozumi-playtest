@@ -8,10 +8,10 @@ A hard samurai action game drawn in ink. Learn the blade, then climb something f
 
 **[Get the latest version](https://github.com/leoscarnes/kurozumi-playtest/releases/latest)**
 
-- **Mac** (567 MB): `Kurozumi-0.3.0-mac.zip`. Best on Apple silicon (M1 or newer).
-- **Windows** (543 MB): `Kurozumi-0.3.0-windows.zip`. 64-bit, with a graphics card that supports Vulkan. This one has not been tried on a real Windows PC yet, so please say whether it starts.
+- **Mac** (571 MB): `Kurozumi-0.4.0-mac.zip`. Best on Apple silicon (M1 or newer).
+- **Windows** (547 MB): `Kurozumi-0.4.0-windows.zip`. 64-bit, with a graphics card that supports Vulkan. This one has not been tried on a real Windows PC yet, so please say whether it starts.
 
-You don't need a GitHub account or anything else installed. If you have an older version, replace it with this one. It fixes the camera spinning around when a giant slams the ground.
+You don't need a GitHub account or anything else installed. If you have an older version, replace it with this one. It has two new giants, far less camera shake, and a samurai who moves with real weight.
 
 ## Everything breaks
 
@@ -26,7 +26,14 @@ You don't need a GitHub account or anything else installed. If you have an older
 
 ## The giants
 
-They come late in Survival, and you can fight any of them straight away in the **Test Arena**.
+They come late in Survival, and you can fight any of them straight away in **Practice**: press G, or Back on a controller, and choose who comes.
+
+![Uwabami, a giant red and cream snake, rears up against a blood moon and slams down on a samurai in a burning temple](pictures/uwabami.gif)
+
+- **Uwabami**, a snake that winds around houses until they burst, dives under the ground, and swallows you whole. Cut your way out from inside.
+- **Yamata no Orochi**, the eight-headed hydra. Cut a neck while its head is stuck, then burn the stump or the head grows back.
+
+![Yamata no Orochi, a hydra with eight horned heads, attacks a samurai in the snow](pictures/orochi.gif)
 
 ![Omukade, a red and black centipede longer than a temple, rears up and bites into the ice as a samurai gets out of the way](pictures/omukade.gif)
 
@@ -46,7 +53,7 @@ They come late in Survival, and you can fight any of them straight away in the *
 - **Duels**, 1v1 to 3v3, first to three rounds.
 - **Capture the flag**, 2v2 or 3v3, on huge maps.
 - **Split screen**, one player above the other. Player two can join from the main menu with a controller.
-- **Practice**, which teaches the moves.
+- **Practice**, which teaches the moves in peace, until you send for somebody to fight: any enemy, any giant, any wave.
 
 Every match runs on your own computer. The other fighters are played by the game, or by a friend in split screen. There is no online play yet.
 
@@ -56,15 +63,14 @@ Every match runs on your own computer. The other fighters are played by the game
 
 ![Two players fighting on one screen, one view above the other](pictures/split-screen.gif)
 
-## New in 0.3.0
+## New in 0.4.0
 
-- The camera no longer spins after a giant's slam
-- Houses that can be brought down, and an eight-story tower with its own finisher
-- The falling temple bell
-- Almost every tree can be felled, and boulders are solid and break
-- Small things on the ground everywhere, cut and thrown by your blows
-- Giants move with their whole weight and tear up the ground
-- Capes and shoulder armor sit properly, and fights start without the shaking
+- Two new giants: Uwabami the snake and Yamata no Orochi the hydra
+- New run, sprint, stop, jump and landing, with weight behind them
+- Far less camera shake
+- Fights and sprinting are a little slower
+- Practice and the Test Arena are one mode, which starts empty
+- The main menu shows more clearly how player two joins
 
 ## Opening it the first time
 
