@@ -2,7 +2,7 @@
 
 A hard samurai action game drawn in ink. Learn the blade, then climb something forty meters tall and cut it down.
 
-![A samurai facing Daidarabotchi, a horned giant of stone, in a burning temple](pictures/daidara.jpg)
+![Daidarabotchi, a horned giant of stone, bends down and slams its hand on a samurai in a burning temple](pictures/daidara.gif)
 
 ## Download
 
@@ -15,29 +15,29 @@ You don't need a GitHub account or anything else installed. If you have an older
 
 ## Everything breaks
 
-![A samurai lands in front of an eight-story tower while its upper floors come down](pictures/tower.jpg)
+![A samurai drives another down through the floors of an eight-story tower, and its upper floors come down](pictures/tower.gif)
 
 - **Houses come down.** Cut the posts and the floors, roofs and rooms fall in, piece by piece. Giants go straight through them.
 - **An eight-story tower** on the temple map. Beat someone in a duel on the third floor or higher and finish them: you go down through the floors together, and only you walk out.
 - **The temple bell.** Cut its rope while somebody stands under it. Then split the bell.
 - **Trees and boulders too.** Almost every tree can be felled, and boulders can be climbed and broken.
 
-![A samurai about to cut the rope of the temple bell with another samurai standing under it](pictures/bell.jpg)
+![A samurai cuts the rope of the temple bell, it drops on another samurai, and the bell is split in two](pictures/bell.gif)
 
 ## The giants
 
 They come late in Survival, and you can fight any of them straight away in the **Test Arena**.
 
-![Omukade, a red and black centipede longer than a temple, circling a samurai on the ice](pictures/omukade.jpg)
+![Omukade, a red and black centipede longer than a temple, rears up and bites into the ice as a samurai gets out of the way](pictures/omukade.gif)
 
 - **Daidarabotchi**, a walking mountain about forty meters tall, with pines and a ruined shrine on its shoulders. Cut the ropes at its ankles to bring it to its knees, then climb it.
 - **Omukade**, a ninety-meter centipede in iron plates. Cut through its rings to shorten it, or get on its back and run for the head.
 - **Gashadokuro**, a giant skeleton that claws itself out of the ground. Break its hands and the skull comes down to you.
 - **The great spider**, and packs of starving **Gaki** that come at you from all sides.
 
-![Gashadokuro, a giant skeleton, under a red moon in the Drowned Graves](pictures/skeleton.jpg)
+![Gashadokuro, a giant skeleton, slams its hand down on a samurai under a red moon in the Drowned Graves](pictures/skeleton.gif)
 
-![A samurai cutting into a pack of Gaki](pictures/gaki.jpg)
+![A samurai cutting into a pack of Gaki](pictures/gaki.gif)
 
 ## Ways to play
 
@@ -50,11 +50,11 @@ They come late in Survival, and you can fight any of them straight away in the *
 
 Every match runs on your own computer. The other fighters are played by the game, or by a friend in split screen. There is no online play yet.
 
-![The maps](pictures/places.jpg)
+![A samurai runs into a fight in each of the four maps](pictures/places.gif)
 
 **Eight weapons:** katana, great cleaver, twin blades, chain scythe, spear, kanabo, naginata and nodachi. Each has its own moves and a special art. In the **Armory** you change your samurai's armor, hair, face and colors. Nothing there makes you stronger.
 
-![Capture the flag in split screen](pictures/split-screen.jpg)
+![Two players fighting on one screen, one view above the other](pictures/split-screen.gif)
 
 ## New in 0.3.0
 
