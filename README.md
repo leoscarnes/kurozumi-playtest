@@ -26,10 +26,20 @@ You don't need a GitHub account or anything else installed. If you have an older
 
 ## Places with people in them
 
+![A fight breaks into a busy restaurant, the guests run, and the whole building comes down](pictures/restaurant.gif)
+
 - **Villages, shops and restaurants** on every map. People eat, cook, sell and work until a fight breaks in. Then they run, or hide behind the screens.
 - **Climb anything built.** Run at a wall and hold jump to go up it, hang from the eaves, and pull yourself onto the roof. Your enemies come after you.
-- **A frozen lake** that breaks under a heavy blow. Fight on in the dark water, and find the way up again.
+
+![A samurai runs up a house in the snow, swings over its balcony and climbs onto the roof](pictures/rooftops.gif)
+
+- **A frozen lake** you can drive somebody through. Fight on in the dark water, then break out through the ice.
+
+![A samurai slams a masked enemy through the ice, fights it under water, and bursts up again](pictures/lake.gif)
+
 - **A high bridge** you can cut down while the duel is still on it.
+
+![A samurai cuts the post of a high bridge, and the two of them fight on the falling planks under a red moon](pictures/bridge.gif)
 
 ## The giants
 
