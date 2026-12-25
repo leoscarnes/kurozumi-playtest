@@ -8,10 +8,10 @@ A hard samurai action game drawn in ink. Learn the blade, then climb something f
 
 **[Get the latest version](https://github.com/leoscarnes/kurozumi-playtest/releases/latest)**
 
-- **Mac** (571 MB): `Kurozumi-0.4.0-mac.zip`. Best on Apple silicon (M1 or newer).
-- **Windows** (547 MB): `Kurozumi-0.4.0-windows.zip`. 64-bit, with a graphics card that supports Vulkan. This one has not been tried on a real Windows PC yet, so please say whether it starts.
+- **Mac** (616 MB): `Kurozumi-0.5.0-mac.zip`. Best on Apple silicon (M1 or newer).
+- **Windows** (592 MB): `Kurozumi-0.5.0-windows.zip`. 64-bit, with a graphics card that supports Vulkan. This one has not been tried on a real Windows PC yet, so please say whether it starts.
 
-You don't need a GitHub account or anything else installed. If you have an older version, replace it with this one. It has two new giants, far less camera shake, and a samurai who moves with real weight.
+You don't need a GitHub account or anything else installed. If you have an older version, replace it with this one. It has maps full of people, walls you can climb, and no more invisible walls.
 
 ## Everything breaks
 
@@ -23,6 +23,13 @@ You don't need a GitHub account or anything else installed. If you have an older
 - **Trees and boulders too.** Almost every tree can be felled, and boulders can be climbed and broken.
 
 ![A samurai cuts the rope of the temple bell, it drops on another samurai, and the bell is split in two](pictures/bell.gif)
+
+## Places with people in them
+
+- **Villages, shops and restaurants** on every map. People eat, cook, sell and work until a fight breaks in. Then they run, or hide behind the screens.
+- **Climb anything built.** Run at a wall and hold jump to go up it, hang from the eaves, and pull yourself onto the roof. Your enemies come after you.
+- **A frozen lake** that breaks under a heavy blow. Fight on in the dark water, and find the way up again.
+- **A high bridge** you can cut down while the duel is still on it.
 
 ## The giants
 
@@ -49,7 +56,7 @@ They come late in Survival, and you can fight any of them straight away in **Pra
 ## Ways to play
 
 - **Survival**, alone or two on one screen. The maps slowly rot into wasteland the longer you last, with surprises and objectives between waves.
-- **Blood Moon**, 2v2 or 3v3. Win your duels to fill your moon. A full moon raises a giant: bring down three to win.
+- **Blood Moon**, 2v2 or 3v3. Win your duels to fill your moon. A full moon raises a giant, one of eight: bring down three to win.
 - **Duels**, 1v1 to 3v3, first to three rounds.
 - **Capture the flag**, 2v2 or 3v3, on huge maps.
 - **Split screen**, one player above the other. Player two can join from the main menu with a controller.
@@ -63,14 +70,16 @@ Every match runs on your own computer. The other fighters are played by the game
 
 ![Two players fighting on one screen, one view above the other](pictures/split-screen.gif)
 
-## New in 0.4.0
+## New in 0.5.0
 
-- Two new giants: Uwabami the snake and Yamata no Orochi the hydra
-- New run, sprint, stop, jump and landing, with weight behind them
-- Far less camera shake
-- Fights and sprinting are a little slower
-- Practice and the Test Arena are one mode, which starts empty
-- The main menu shows more clearly how player two joins
+- People on every map, and restaurants that come down around a fight
+- Climbing: up walls, along ledges, onto roofs
+- The frozen lake and the breaking bridge
+- Eight different giants in Blood Moon
+- Maps end in rock, gates, cliffs and deep water instead of invisible walls
+- Trees and grass no longer pop in as you walk
+- The left arm is carried naturally when walking, running and sprinting
+- Real mountains, cleaner snow and grass, and a tidier Armory
 
 ## Opening it the first time
 
@@ -92,6 +101,7 @@ Your computer will warn you, because this is a test version that Apple and Micro
 | | Keyboard and mouse |
 |---|---|
 | Move, sprint, jump | WASD, Shift, Space |
+| Climb | run at a wall and hold Space |
 | Dash | double-tap a direction |
 | Attack, hold to charge | left click |
 | Parry | right click |
@@ -107,6 +117,7 @@ Controllers work too, and everything can be changed in Settings. Split screen ne
 
 - The biggest halls and shrines do not come down yet.
 - Duels start far from the tower, so you have to lure your opponent up there.
+- In Capture the Flag on the bamboo map, the computer's side rarely manages to score.
 - The biggest fights are heavy. If it runs slowly, go down one step on the quality preset in Settings first.
 
 ## Feedback
